@@ -1,120 +1,134 @@
-<h1 align="center">
-Software Architecture · Artificial Intelligence · Scalable Systems
-</h1>
+# Bastian Landskron
 
-<p align="center">
-  <strong>CEO & CTO | Software Architect | Full Stack Engineer | AI Solutions Developer</strong>
-</p>
+**Software Architect and Full Stack Engineer** working across software
+engineering, artificial intelligence, automation and cloud systems.
 
-<p align="center">
-Building production-ready software solutions through engineering, automation and applied artificial intelligence.
-</p>
+I design and build maintainable backend platforms, developer tools and
+AI-enabled products, from architecture and APIs to deployment and
+user-facing applications.
 
-# Professional Summary
+## About Me
 
-Software Architect and Full Stack Engineer focused on designing scalable platforms, distributed systems and artificial intelligence solutions.
+My work sits at the intersection of **software architecture**, **applied AI**
+and **automation**. I focus on scalable systems, distributed services,
+integrations and practical products that can be operated and evolved over time.
 
-My work combines software engineering, cloud infrastructure and product development to transform complex business problems into reliable technological solutions.
+I am also expanding my scientific foundation through Applied Physics studies
+and contribute to technology education as an accredited SENCE facilitator.
 
-I have experience leading technical initiatives, designing backend architectures, implementing AI-driven systems and building end-to-end digital products with a strong focus on scalability, maintainability and long-term value.
+## Current Focus
 
-Currently expanding my scientific foundation through studies in Applied Physics, integrating mathematical thinking, modeling and analytical approaches into software design.
+<!-- markdownlint-disable MD013 -->
+- Building and maintaining [Agnara](https://github.com/Blandskron/agnara), a Python framework for modern services.
+- Exploring AI services, retrieval systems, agents and workflow automation.
+- Developing backend systems with Python, Django, FastAPI, Docker and Kubernetes.
+<!-- markdownlint-enable MD013 -->
 
-Additionally, I contribute to technology education as an accredited SENCE facilitator, supporting the development of new digital talent.
+## Featured Projects
 
----
+### [Agnara](https://github.com/Blandskron/agnara)
 
-# Core Expertise
+Python framework for building modern services and exposing business
+capabilities through HTTP, MCP and agent-oriented interfaces.
 
-## Software Architecture & Backend Engineering
+`Python` · `AI agents` · `Architecture`
 
-* Design of scalable backend systems and distributed architectures.
-* Microservices architecture and domain-oriented software design.
-* REST API development and enterprise integrations.
-* Authentication, authorization and multi-tenant platforms.
-* Software quality, maintainability and engineering standards.
+### [Pentest Agent](https://github.com/Blandskron/pentest-agent)
 
-Technologies:
+Automated web security auditing that combines classical testing techniques
+with AI-assisted, structured reporting.
 
-Python · Django · FastAPI · Java · Spring Boot · REST APIs · Microservices · Clean Architecture
+`Python` · `Security` · `AI`
 
----
+### [Document AI Platform](https://github.com/Blandskron/document-ai-platform)
 
-## Artificial Intelligence & Automation
+Professional project focused on document processing and AI-enabled workflows.
 
-* Development of AI-powered business solutions.
-* Integration of Large Language Models into production environments.
-* Intelligent agents and workflow automation.
-* Retrieval systems and knowledge-based assistants.
+`TypeScript` · `AI` · `Automation`
 
-Technologies:
+### [Finite Knowledge Theory](https://github.com/Blandskron/finite-knowledge-theory)
 
-OpenAI API · LangChain · RAG Systems · Vector Databases · Machine Learning · n8n
+Open research project exploring finite foundations for knowledge
+representation and domain-specific language models.
 
----
+`Python` · `Research` · `Knowledge representation`
 
-## Cloud Infrastructure & DevOps
+### [Binaural Studio Core](https://github.com/Blandskron/binaural-studio-core)
 
-* Deployment and operation of production applications.
-* Containerized environments and cloud-native architectures.
-* Continuous integration and delivery workflows.
+Web Audio API application for real-time binaural frequency synthesis, designed
+with accessibility and cognitive UX in mind.
 
-Technologies:
+`Web Audio API` · `JavaScript` · `Accessibility`
 
-Docker · Kubernetes · AWS · Azure · Railway · CI/CD · Linux
+## Core Expertise
 
----
+### Software Architecture
 
-## Frontend Engineering
+Distributed systems, microservices, domain-oriented design, Clean
+Architecture, REST APIs, authentication and multi-tenant platforms.
 
-Development of modern interfaces focused on performance, usability and business requirements.
+### Backend Engineering
 
-Technologies:
+Python, Django, FastAPI, Java, Spring Boot, integrations, testing and
+maintainable production services.
 
-React · Angular · Next.js · TypeScript · Tailwind CSS
+### Artificial Intelligence & Automation
 
----
+Large Language Models, OpenAI API, LangChain, RAG systems, vector databases,
+AI agents, Machine Learning and n8n workflows.
 
-# Leadership & Education
+### Cloud & DevOps
 
-Founder and technical leader focused on creating digital products and scalable software solutions.
+Docker, Kubernetes, AWS, Azure, Railway, Linux and CI/CD delivery workflows.
 
-SENCE accredited technology facilitator with experience training developers in:
+### Frontend Engineering
 
-* Full Stack Development
-* Software Engineering Practices
-* UX/UI Fundamentals
-* Cybersecurity Fundamentals
+React, Angular, Next.js, TypeScript and Tailwind CSS for
+performance-conscious, usable interfaces.
 
-More than 90 students mentored through professional technology programs.
+### Security & Education
 
----
+Web security fundamentals, ethical application security and developer
+education in full-stack development, software engineering and UX/UI
+fundamentals.
 
-# Technology Stack
+## Tech Stack
 
-| Area                    | Technologies                                           |
-| ----------------------- | ------------------------------------------------------ |
-| Backend                 | Python, Django, FastAPI, Java, Spring Boot             |
-| Architecture            | Microservices, Clean Architecture, Distributed Systems |
-| Artificial Intelligence | LLMs, RAG, AI Agents, Automation                       |
-| Frontend                | Angular, React, Next.js, TypeScript                    |
-| Cloud & DevOps          | Docker, Kubernetes, AWS, Azure, CI/CD                  |
-| Databases               | PostgreSQL, SQL Server, MySQL, Redis, Vector DB        |
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, Java, TypeScript, JavaScript |
+| Backend | Django, FastAPI, Spring Boot, REST |
+| AI | LLMs, OpenAI API, LangChain, RAG, AI agents |
+| Frontend | React, Angular, Next.js, Tailwind CSS |
+| Data | PostgreSQL, SQL Server, MySQL, Redis, vector databases |
+| Cloud & DevOps | Docker, Kubernetes, AWS, Azure, Railway, Linux, CI/CD |
+| Automation | n8n, workflow automation, API integrations |
 
----
+## Open Source & Contributions
 
-# GitHub Activity
+I publish and maintain public projects that explore software architecture, AI
+applications, security tooling, developer education and research. Current
+public work includes [Agnara](https://github.com/Blandskron/agnara), its related
+services, and the projects listed above.
 
-<div align="center">
+I also contribute to technology education as an accredited SENCE facilitator,
+having mentored more than 90 students through professional technology programs.
 
-<img src="https://github-readme-stats.vercel.app/api?username=blandskron&show_icons=true&theme=github_dark&count_private=true" />
+## Learning & Research
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=blandskron&layout=compact&theme=github_dark" />
+Applied Physics studies inform my interest in mathematical thinking, modeling
+and analytical approaches to software design. [Finite Knowledge Theory](https://github.com/Blandskron/finite-knowledge-theory)
+is an open research project exploring formal approaches to knowledge
+representation.
 
-</div>
+## Connect
 
----
+- [Website](https://blandskron.com/)
+- [GitHub](https://github.com/Blandskron)
 
-<p align="center">
-Software Engineering · Artificial Intelligence · Product Development
-</p>
+## GitHub Activity
+
+I keep my current work in public repositories and update them through ongoing
+development, maintenance and open-source collaboration.
+
+[View public repositories and activity](https://github.com/Blandskron?tab=repositories)
