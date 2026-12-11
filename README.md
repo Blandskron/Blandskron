@@ -95,3 +95,5 @@ For project-specific feedback or contributions, open an issue or pull request in
 **2026 · Bastian Landskron**
 
 </div>
+
+[![Blandskron's GitHub stats](https://gitshine.com/card/Blandskron)](https://gitshine.com/stats/Blandskron)
